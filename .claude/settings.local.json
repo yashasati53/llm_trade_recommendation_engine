@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import yfinance, requests, pydantic, dotenv, anthropic, streamlit, rapidfuzz; print\\('all imports ok'\\)\")",
+      "Bash(python -m py_compile config.py models.py normalize.py matcher.py prices.py validator.py storage.py orchestrator.py app.py news/*.py llm/*.py)",
+      "Bash(python -c ' *)",
+      "Bash(python -m py_compile matcher.py scripts/build_stocks_csv.py)",
+      "Bash(python -m py_compile config.py models.py normalize.py matcher.py prices.py validator.py storage.py orchestrator.py app.py news/*.py llm/*.py scripts/*.py)",
+      "Bash(rm -f run_history.db)",
+      "Bash(rm -rf __pycache__ */__pycache__)",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(python -m py_compile config.py orchestrator.py llm/*.py)",
+      "Bash(python -m py_compile llm/gemini_provider.py)"
+    ]
+  }
+}
