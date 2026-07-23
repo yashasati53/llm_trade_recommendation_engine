@@ -1,0 +1,120 @@
+[2026-07-23 09:08:12] [INFO] [api_logger] === Started pipeline run API call tracking ===
+[2026-07-23 09:08:13] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1166.2ms details=Batch 1: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:32] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=19536.7ms details=Batch 2: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:33] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=871.3ms details=Batch 3: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:34] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=926.7ms details=Batch 4: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:35] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=898.1ms details=Batch 5: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:36] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=877.9ms details=Batch 6: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:37] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1440.0ms details=Batch 7: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:38] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=922.6ms details=Batch 8: fetched 3 articles for 250 symbols
+[2026-07-23 09:08:39] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=826.5ms details=Batch 9: fetched 3 articles for 47 symbols
+[2026-07-23 09:08:41] [INFO] [api_logger] [news.eodhd] [SUCCESS] endpoint=GET https://eodhd.com/api/news code=200 latency=2303.8ms details=Fetched 50 articles
+[2026-07-23 09:08:42] [INFO] [api_logger] [news.newsdata] [SUCCESS] endpoint=GET https://newsdata.io/api/1/news code=200 latency=978.2ms details=Fetched 10 articles
+[2026-07-23 09:08:43] [INFO] [api_logger] [news.gnews] [SUCCESS] endpoint=GET https://gnews.io/api/v4/top-headlines code=200 latency=914.9ms details=Fetched 10 articles
+[2026-07-23 09:08:44] [INFO] [api_logger] [news.newsapi] [SUCCESS] endpoint=GET https://newsapi.org/v2/top-headlines code=200 latency=511.5ms details=Fetched 0 articles
+[2026-07-23 09:08:48] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(AAVAS.NS).history(1d) code=200 latency=4358.1ms details=Ticker: AAVAS, Price: ₹1,444.00
+[2026-07-23 09:09:28] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(AUBANK.NS).history(1d) code=500 latency=40020.4ms details=Ticker: AUBANK, error: Failed to perform, curl: (28) Operation timed out after 30005 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-07-23 09:10:08] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BAJAJ-AUTO.NS).history(1d) code=500 latency=40030.2ms details=Ticker: BAJAJ-AUTO, error: Failed to perform, curl: (28) Operation timed out after 30012 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-07-23 09:10:28] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BAJFINANCE.NS).history(1d) code=404 latency=20032.5ms details=Ticker: BAJFINANCE, empty history returned
+[2026-07-23 09:10:48] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BANDHANBNK.NS).history(1d) code=404 latency=20015.2ms details=Ticker: BANDHANBNK, empty history returned
+[2026-07-23 09:10:58] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BANKBARODA.NS).history(1d) code=404 latency=10010.3ms details=Ticker: BANKBARODA, empty history returned
+[2026-07-23 09:11:02] [INFO] [api_logger] === Started pipeline run API call tracking ===
+[2026-07-23 09:11:04] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1240.8ms details=Batch 1: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:05] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=981.2ms details=Batch 2: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:16] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=11447.5ms details=Batch 3: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:18] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BHARATCOAL.NS).history(1d) code=404 latency=20021.5ms details=Ticker: BHARATCOAL, empty history returned
+[2026-07-23 09:11:21] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=5403.7ms details=Batch 4: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:22] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=979.2ms details=Batch 5: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:23] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=894.8ms details=Batch 6: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:24] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=902.5ms details=Batch 7: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:25] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=923.8ms details=Batch 8: fetched 3 articles for 250 symbols
+[2026-07-23 09:11:26] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=890.2ms details=Batch 9: fetched 3 articles for 47 symbols
+[2026-07-23 09:11:28] [INFO] [api_logger] [news.eodhd] [SUCCESS] endpoint=GET https://eodhd.com/api/news code=200 latency=2309.3ms details=Fetched 50 articles
+[2026-07-23 09:11:29] [INFO] [api_logger] [news.newsdata] [SUCCESS] endpoint=GET https://newsdata.io/api/1/news code=200 latency=979.2ms details=Fetched 10 articles
+[2026-07-23 09:11:30] [INFO] [api_logger] [news.gnews] [SUCCESS] endpoint=GET https://gnews.io/api/v4/top-headlines code=200 latency=926.6ms details=Fetched 10 articles
+[2026-07-23 09:11:31] [INFO] [api_logger] [news.newsapi] [SUCCESS] endpoint=GET https://newsapi.org/v2/top-headlines code=200 latency=516.3ms details=Fetched 0 articles
+[2026-07-23 09:11:32] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(AAVAS.NS).history(1d) code=200 latency=809.6ms details=Ticker: AAVAS, Price: ₹1,444.00
+[2026-07-23 09:11:32] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(AUBANK.NS).history(1d) code=200 latency=226.5ms details=Ticker: AUBANK, Price: ₹980.20
+[2026-07-23 09:11:32] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BAJAJ-AUTO.NS).history(1d) code=200 latency=242.7ms details=Ticker: BAJAJ-AUTO, Price: ₹10,998.50
+[2026-07-23 09:11:32] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BAJFINANCE.NS).history(1d) code=200 latency=300.0ms details=Ticker: BAJFINANCE, Price: ₹1,060.30
+[2026-07-23 09:11:33] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BANDHANBNK.NS).history(1d) code=200 latency=237.6ms details=Ticker: BANDHANBNK, Price: ₹173.50
+[2026-07-23 09:11:33] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BANKBARODA.NS).history(1d) code=200 latency=143.3ms details=Ticker: BANKBARODA, Price: ₹245.75
+[2026-07-23 09:11:33] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BHARATCOAL.NS).history(1d) code=200 latency=208.3ms details=Ticker: BHARATCOAL, Price: ₹34.92
+[2026-07-23 09:11:33] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(BPCL.NS).history(1d) code=200 latency=268.5ms details=Ticker: BPCL, Price: ₹314.00
+[2026-07-23 09:11:33] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(CANBK.NS).history(1d) code=200 latency=128.1ms details=Ticker: CANBK, Price: ₹126.46
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(CRISIL.NS).history(1d) code=200 latency=264.4ms details=Ticker: CRISIL, Price: ₹4,495.20
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(DRREDDY.NS).history(1d) code=200 latency=130.7ms details=Ticker: DRREDDY, Price: ₹1,182.80
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(HAL.NS).history(1d) code=200 latency=224.3ms details=Ticker: HAL, Price: ₹4,574.80
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(HDFCBANK.NS).history(1d) code=200 latency=131.3ms details=Ticker: HDFCBANK, Price: ₹753.15
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(ICICIBANK.NS).history(1d) code=200 latency=128.7ms details=Ticker: ICICIBANK, Price: ₹1,440.70
+[2026-07-23 09:11:34] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(IIFL.NS).history(1d) code=200 latency=242.2ms details=Ticker: IIFL, Price: ₹570.35
+[2026-07-23 09:11:35] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(INDUSINDBK.NS).history(1d) code=200 latency=286.3ms details=Ticker: INDUSINDBK, Price: ₹1,069.30
+[2026-07-23 09:11:35] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(INFY.NS).history(1d) code=200 latency=136.1ms details=Ticker: INFY, Price: ₹1,052.10
+[2026-07-23 09:11:35] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(KOTAKBANK.NS).history(1d) code=200 latency=134.3ms details=Ticker: KOTAKBANK, Price: ₹381.15
+[2026-07-23 09:11:35] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(MASTEK.NS).history(1d) code=200 latency=280.0ms details=Ticker: MASTEK, Price: ₹1,715.40
+[2026-07-23 09:11:36] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(MOTILALOFS.NS).history(1d) code=200 latency=267.6ms details=Ticker: MOTILALOFS, Price: ₹943.05
+[2026-07-23 09:11:36] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(NHPC.NS).history(1d) code=200 latency=237.6ms details=Ticker: NHPC, Price: ₹80.28
+[2026-07-23 09:11:36] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(NTPC.NS).history(1d) code=200 latency=275.5ms details=Ticker: NTPC, Price: ₹350.50
+[2026-07-23 09:11:36] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(PATELENG.NS).history(1d) code=200 latency=214.5ms details=Ticker: PATELENG, Price: ₹29.05
+[2026-07-23 09:11:36] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(SBIN.NS).history(1d) code=200 latency=131.4ms details=Ticker: SBIN, Price: ₹1,025.00
+[2026-07-23 09:11:37] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(UCOBANK.NS).history(1d) code=200 latency=253.3ms details=Ticker: UCOBANK, Price: ₹26.55
+[2026-07-23 09:11:37] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(UJJIVANSFB.NS).history(1d) code=200 latency=205.9ms details=Ticker: UJJIVANSFB, Price: ₹65.05
+[2026-07-23 09:11:37] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(YESBANK.NS).history(1d) code=200 latency=117.1ms details=Ticker: YESBANK, Price: ₹23.24
+[2026-07-23 09:11:37] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yfinance.Ticker(ZENTEC.NS).history(1d) code=200 latency=296.3ms details=Ticker: ZENTEC, Price: ₹1,814.70
+[2026-07-23 09:11:38] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BHARATFORG.NS).history(1d) code=404 latency=20016.5ms details=Ticker: BHARATFORG, empty history returned
+[2026-07-23 09:11:48] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(BPCL.NS).history(1d) code=404 latency=10017.4ms details=Ticker: BPCL, empty history returned
+[2026-07-23 09:11:58] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(CANBK.NS).history(1d) code=404 latency=10018.8ms details=Ticker: CANBK, empty history returned
+[2026-07-23 09:12:03] [INFO] [api_logger] [llm.gemini] [SUCCESS] endpoint=model:gemini-2.5-flash code=200 latency=25204.3ms details=Analyzed 28 candidates, generated 5 recommendations
+[2026-07-23 09:12:03] [INFO] [api_logger] [telegram] [SUCCESS] endpoint=POST https://api.telegram.org/bot[REDACTED]/sendMessage code=200 latency=947.5ms details=Sent 5 recommendations to chat 1036208517
+[2026-07-23 09:12:08] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(CRISIL.NS).history(1d) code=404 latency=10014.5ms details=Ticker: CRISIL, empty history returned
+[2026-07-23 09:12:18] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(DRREDDY.NS).history(1d) code=404 latency=10018.1ms details=Ticker: DRREDDY, empty history returned
+[2026-07-23 09:12:28] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(HAL.NS).history(1d) code=404 latency=10017.4ms details=Ticker: HAL, empty history returned
+[2026-07-23 09:12:38] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(HDFCBANK.NS).history(1d) code=404 latency=10011.3ms details=Ticker: HDFCBANK, empty history returned
+[2026-07-23 09:12:48] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(ICICIBANK.NS).history(1d) code=404 latency=10015.2ms details=Ticker: ICICIBANK, empty history returned
+[2026-07-23 09:12:58] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(IIFL.NS).history(1d) code=404 latency=10018.7ms details=Ticker: IIFL, empty history returned
+[2026-07-23 09:13:08] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(INDUSINDBK.NS).history(1d) code=404 latency=10004.5ms details=Ticker: INDUSINDBK, empty history returned
+[2026-07-23 09:13:19] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(INFY.NS).history(1d) code=404 latency=10016.6ms details=Ticker: INFY, empty history returned
+[2026-07-23 09:13:29] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(KOTAKBANK.NS).history(1d) code=404 latency=10015.3ms details=Ticker: KOTAKBANK, empty history returned
+[2026-07-23 09:13:39] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(MASTEK.NS).history(1d) code=404 latency=10013.0ms details=Ticker: MASTEK, empty history returned
+[2026-07-23 09:13:49] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(MOTILALOFS.NS).history(1d) code=404 latency=10018.4ms details=Ticker: MOTILALOFS, empty history returned
+[2026-07-23 09:13:59] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(NHPC.NS).history(1d) code=404 latency=10008.4ms details=Ticker: NHPC, empty history returned
+[2026-07-23 09:14:09] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(NTPC.NS).history(1d) code=404 latency=10003.2ms details=Ticker: NTPC, empty history returned
+[2026-07-23 09:14:19] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(PATELENG.NS).history(1d) code=404 latency=10003.9ms details=Ticker: PATELENG, empty history returned
+[2026-07-23 09:14:29] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(SBIN.NS).history(1d) code=404 latency=10018.0ms details=Ticker: SBIN, empty history returned
+[2026-07-23 09:14:39] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(UCOBANK.NS).history(1d) code=404 latency=10004.2ms details=Ticker: UCOBANK, empty history returned
+[2026-07-23 09:14:49] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(UJJIVANSFB.NS).history(1d) code=404 latency=10016.1ms details=Ticker: UJJIVANSFB, empty history returned
+[2026-07-23 09:14:59] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(YESBANK.NS).history(1d) code=404 latency=10005.0ms details=Ticker: YESBANK, empty history returned
+[2026-07-23 09:15:09] [ERROR] [api_logger] [prices.yfinance] [FAILED] endpoint=yfinance.Ticker(ZENTEC.NS).history(1d) code=404 latency=10014.9ms details=Ticker: ZENTEC, empty history returned
+[2026-07-23 09:15:20] [INFO] [api_logger] [llm.gemini] [SUCCESS] endpoint=model:gemini-2.5-flash code=200 latency=11383.0ms details=Analyzed 1 candidates, generated 1 recommendations
+[2026-07-23 09:15:21] [INFO] [api_logger] [telegram] [SUCCESS] endpoint=POST https://api.telegram.org/bot[REDACTED]/sendMessage code=200 latency=997.5ms details=Sent 1 recommendations to chat 1036208517
+[2026-07-23 09:48:33] [INFO] [api_logger] === Started pipeline run API call tracking ===
+[2026-07-23 09:48:34] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=965.4ms details=Batch 1: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:35] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=980.1ms details=Batch 2: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:36] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1501.5ms details=Batch 3: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:37] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=961.5ms details=Batch 4: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:38] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=840.8ms details=Batch 5: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:39] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=905.5ms details=Batch 6: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:40] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=893.1ms details=Batch 7: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:41] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=889.6ms details=Batch 8: fetched 3 articles for 250 symbols
+[2026-07-23 09:48:42] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=876.2ms details=Batch 9: fetched 3 articles for 47 symbols
+[2026-07-23 09:48:44] [INFO] [api_logger] [news.eodhd] [SUCCESS] endpoint=GET https://eodhd.com/api/news code=200 latency=2329.1ms details=Fetched 50 articles
+[2026-07-23 09:48:45] [INFO] [api_logger] [news.newsdata] [SUCCESS] endpoint=GET https://newsdata.io/api/1/news code=200 latency=1043.0ms details=Fetched 10 articles
+[2026-07-23 09:48:46] [INFO] [api_logger] [news.gnews] [SUCCESS] endpoint=GET https://gnews.io/api/v4/top-headlines code=200 latency=946.6ms details=Fetched 10 articles
+[2026-07-23 09:48:46] [INFO] [api_logger] [news.newsapi] [SUCCESS] endpoint=GET https://newsapi.org/v2/top-headlines code=200 latency=483.9ms details=Fetched 0 articles
+[2026-07-23 09:48:58] [INFO] [api_logger] [prices.yfinance] [SUCCESS] endpoint=yf.download(24 tickers, period=1d) code=200 latency=11281.8ms details=Batch fetched prices for 23/24 candidate tickers
+[2026-07-23 09:49:26] [INFO] [api_logger] [llm.gemini] [SUCCESS] endpoint=model:gemini-2.5-flash code=200 latency=28508.3ms details=Analyzed 23 candidates, generated 5 recommendations
+[2026-07-23 09:49:27] [INFO] [api_logger] [telegram] [SUCCESS] endpoint=POST https://api.telegram.org/bot[REDACTED]/sendMessage code=200 latency=1031.4ms details=Sent 5 recommendations to chat 1036208517
+[2026-07-23 09:54:06] [INFO] [api_logger] === Started pipeline run API call tracking ===
+[2026-07-23 09:54:07] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1008.4ms details=Batch 1: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:08] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=894.6ms details=Batch 2: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:09] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=882.5ms details=Batch 3: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:10] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=945.5ms details=Batch 4: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:11] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=942.5ms details=Batch 5: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:13] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1570.1ms details=Batch 6: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:14] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=926.6ms details=Batch 7: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:15] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=1665.8ms details=Batch 8: fetched 3 articles for 250 symbols
+[2026-07-23 09:54:16] [INFO] [api_logger] [news.marketaux] [SUCCESS] endpoint=GET https://api.marketaux.com/v1/news/all code=200 latency=866.8ms details=Batch 9: fetched 3 articles for 47 symbols
+[2026-07-23 09:54:18] [INFO] [api_logger] [news.eodhd] [SUCCESS] endpoint=GET https://eodhd.com/api/news code=200 latency=2264.0ms details=Fetched 50 articles
+[2026-07-23 09:54:19] [INFO] [api_logger] [news.newsdata] [SUCCESS] endpoint=GET https://newsdata.io/api/1/news code=200 latency=1065.0ms details=Fetched 10 articles
+[2026-07-23 09:54:20] [INFO] [api_logger] [news.gnews] [SUCCESS] endpoint=GET https://gnews.io/api/v4/top-headlines code=200 latency=918.2ms details=Fetched 10 articles
+[2026-07-23 09:54:21] [INFO] [api_logger] [news.newsapi] [SUCCESS] endpoint=GET https://newsapi.org/v2/top-headlines code=200 latency=507.8ms details=Fetched 0 articles

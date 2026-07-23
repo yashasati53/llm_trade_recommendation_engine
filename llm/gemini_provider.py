@@ -1,11 +1,12 @@
 import json
 import re
+import time
 from typing import List
 
 from google import genai
-
 from pydantic import ValidationError
 
+from api_logger import record_api_call
 from config import GEMINI_API_KEY, GEMINI_MODEL, MAX_RECOMMENDATIONS
 from llm.base import LLMProvider
 from llm.prompts import SYSTEM_PROMPT, build_user_content
@@ -99,6 +100,12 @@ class GeminiProvider(LLMProvider):
 
     def analyze(self, candidates: List[Candidate], budget: float) -> RecommendationsResponse:
         if not candidates:
+            record_api_call(
+                service="llm.gemini",
+                endpoint=f"model:{GEMINI_MODEL}",
+                status="SKIPPED",
+                details="No candidates provided for analysis",
+            )
             return RecommendationsResponse(recommendations=[])
 
         user_content = build_user_content(candidates, budget)
@@ -109,30 +116,51 @@ class GeminiProvider(LLMProvider):
             "before or after the JSON."
         )
 
-        interaction = self.client.interactions.create(
-            model=GEMINI_MODEL,
-            system_instruction=system_instruction,
-            input=user_content,
-            response_format={
-                "type": "text",
-                "mime_type": "application/json",
-                "schema": _RESPONSE_SCHEMA,
-            },
-        )
+        start_time = time.time()
+        try:
+            interaction = self.client.interactions.create(
+                model=GEMINI_MODEL,
+                system_instruction=system_instruction,
+                input=user_content,
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": _RESPONSE_SCHEMA,
+                },
+            )
+            latency = (time.time() - start_time) * 1000
 
-        parsed = _parse_json_response(interaction.output_text)
-        if isinstance(parsed, list):
-            parsed = {"recommendations": parsed}
+            parsed = _parse_json_response(interaction.output_text)
+            if isinstance(parsed, list):
+                parsed = {"recommendations": parsed}
 
-        # Gemini's schema adherence is a soft hint, not a hard guarantee --
-        # validate item-by-item so one malformed recommendation (e.g. a
-        # dropped required field) doesn't discard an otherwise-good batch.
-        raw_items = parsed.get("recommendations", []) if isinstance(parsed, dict) else []
-        valid_recommendations = []
-        for item in raw_items:
-            try:
-                valid_recommendations.append(Recommendation.model_validate(item))
-            except ValidationError as e:
-                print(f"[gemini] dropping malformed recommendation: {item} ({e})")
+            raw_items = parsed.get("recommendations", []) if isinstance(parsed, dict) else []
+            valid_recommendations = []
+            for item in raw_items:
+                try:
+                    valid_recommendations.append(Recommendation.model_validate(item))
+                except ValidationError as e:
+                    print(f"[gemini] dropping malformed recommendation: {item} ({e})")
 
-        return RecommendationsResponse(recommendations=valid_recommendations[:MAX_RECOMMENDATIONS])
+            final_recs = valid_recommendations[:MAX_RECOMMENDATIONS]
+            record_api_call(
+                service="llm.gemini",
+                endpoint=f"model:{GEMINI_MODEL}",
+                status="SUCCESS",
+                status_code=200,
+                latency_ms=latency,
+                details=f"Analyzed {len(candidates)} candidates, generated {len(final_recs)} recommendations",
+            )
+            return RecommendationsResponse(recommendations=final_recs)
+        except Exception as e:
+            latency = (time.time() - start_time) * 1000
+            record_api_call(
+                service="llm.gemini",
+                endpoint=f"model:{GEMINI_MODEL}",
+                status="FAILED",
+                status_code=500,
+                latency_ms=latency,
+                details=f"Gemini API analysis failed: {e}",
+            )
+            raise
+
